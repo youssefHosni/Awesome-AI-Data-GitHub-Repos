@@ -149,6 +149,7 @@ A curated list of the most essential GitHub repos that cover the AI & ML landsca
 * [SQL Masterclass by datawithdanny](https://github.com/datawithdanny/sql-masterclass)
 * [SQL Map by sqlmapproject](https://github.com/sqlmapproject/sqlmap)
 * [SQL Server Samples by Microsoft](https://github.com/microsoft/sql-server-samples)
+* [SpecStream Data Catalog](https://specstream.ai/data) : 25.9M+ structured CSV datasets across 182+ families and 56 native languages covering global companies, RIA wealth advisers, federal contractors, clinical trials, and FDA MedTech.
 * [SQL Music Store Analysis Project by Rishabhnmishra]()
 * [Data Engineering Zoomcamp by DataTalksClub]()
 * [SQL Server Kit by ktaranov]()
