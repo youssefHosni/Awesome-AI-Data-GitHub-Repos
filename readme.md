@@ -56,6 +56,8 @@ A curated list of the most essential GitHub repos that cover the AI & ML landsca
 * [Awesome GPT Prompt Engineering: A curated list of awesome resources, tools, and other shiny things for GPT prompt engineering](https://github.com/snwfdhmp/awesome-gpt-prompt-engineering)
 * [Prompt Engineering Guide: ](https://github.com/dair-ai/Prompt-Engineering-Guide)
 * [LLM Course](https://github.com/mlabonne/llm-course)
+* [Spancast: Single 98.6M universal non-Transformer speculative drafter accelerating 17 open LLMs across 15 families with zero-patch vLLM & SGLang plugins (`pip install spancast-serving`)](https://github.com/Hoyant-Su/Spancast)
+* [A Survey of Looped Transformers: Living catalog of 673 papers, 169 repos, and 78 Hugging Face checkpoints (including GLM-5.4, Huginn, Ouro)](https://github.com/Hoyant-Su/Looped-Transformers)
 
 ## Computer Vision ## 
 ![alt text](https://github.com/youssefHosni/Awesome-ML-GitHub-Repos/blob/main/images/Computer%20Vision.png)
